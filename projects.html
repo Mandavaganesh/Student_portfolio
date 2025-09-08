@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | MANDAVA GANESH KUMAR</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Link to your custom CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-900/80 backdrop-blur-md shadow-lg shadow-black/20 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="index.html" class="text-2xl font-bold text-white rounded-md p-2 hover:bg-gray-700 transition-colors duration-300">
+                MANDAVA GANESH KUMAR
+            </a>
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-300 hover:text-blue-400 font-medium transition-colors duration-300">Home</a>
+                <a href="about.html" class="text-gray-300 hover:text-blue-400 font-medium transition-colors duration-300">About</a>
+                <a href="projects.html" class="text-blue-400 font-bold transition-colors duration-300">Projects</a>
+                <a href="skills.html" class="text-gray-300 hover:text-blue-400 font-medium transition-colors duration-300">Skills</a>
+                <a href="contact.html" class="text-gray-300 hover:text-blue-400 font-medium transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-300 hover:bg-gray-700 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 shadow-md rounded-b-lg overflow-hidden">
+            <a href="index.html" class="block py-3 px-6 text-gray-300 hover:bg-gray-700 font-medium transition-colors">Home</a>
+            <a href="about.html" class="block py-3 px-6 text-gray-300 hover:bg-gray-700 font-medium transition-colors">About</a>
+            <a href="projects.html" class="block py-3 px-6 text-blue-400 font-bold hover:bg-gray-700 transition-colors">Projects</a>
+            <a href="skills.html" class="block py-3 px-6 text-gray-300 hover:bg-gray-700 font-medium transition-colors">Skills</a>
+            <a href="contact.html" class="block py-3 px-6 text-gray-300 hover:bg-gray-700 font-medium transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 md:py-24">
+        <section>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white text-center mb-12">My Projects</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Project Card 1 -->
+                <div id="project1" class="bg-gray-800 rounded-lg shadow-lg hover:shadow-blue-500/20 transition-all duration-300 ease-in-out hover:-translate-y-2 overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/2563EB/ffffff?text=Online+Voting" alt="Online Voting System Thumbnail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Online Voting System</h3>
+                        <p class="text-gray-400 text-sm mb-4">Designed and implemented a secure voting platform supporting over 500 concurrent users with real-time vote tallying. Features JWT-based authentication and RBAC, deployed on AWS EC2 with a CI/CD pipeline.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">Spring Boot</span>
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">React</span>
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">MySQL</span>
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">AWS</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="text-gray-400 font-medium hover:text-white transition-colors">GitHub <i class="fab fa-github ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div id="project2" class="bg-gray-800 rounded-lg shadow-lg hover:shadow-blue-500/20 transition-all duration-300 ease-in-out hover:-translate-y-2 overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/93C5FD/1E3A8A?text=Timetable+Scheduler" alt="Timetable Scheduler Thumbnail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Timetable Scheduler</h3>
+                        <p class="text-gray-400 text-sm mb-4">Engineered a conflict-free scheduling system for 30+ faculty. Implemented a dynamic algorithm to auto-resolve 95% of slot clashes and enabled email notifications with JavaMail API.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">Spring Boot</span>
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">PostgreSQL</span>
+                            <span class="inline-block bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-0.5 rounded-full">JavaMail API</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="text-gray-400 font-medium hover:text-white transition-colors">GitHub <i class="fab fa-github ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-center py-6 border-t border-gray-800">
+        <p class="text-gray-500">&copy; 2024 MANDAVA GANESH KUMAR. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Link to your JavaScript file for interactivity -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
